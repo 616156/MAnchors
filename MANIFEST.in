@@ -1,0 +1,12 @@
+include anchorx/bundle.js
+include LICENSE
+include README.md
+include requirements.txt
+recursive-include tests test_*.py
+global-exclude *.py[cod]
+prune data
+prune dataset
+prune datasets
+prune weights
+prune checkpoints
+prune runs
